@@ -1,0 +1,21 @@
+{
+  "name": "Microcirugía Ocular Rosario",
+  "short_name": "Microcirugía Ocular",
+  "lang": "es-AR",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7f8fb",
+  "theme_color": "#34468c",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
